@@ -1,0 +1,32 @@
+[
+    {
+        "id":1,
+        "question":"Qual é a capital da França?",
+        "options":["Londres", "Berlin","Paris","Madrid"],
+        "answer": "Paris"
+    },
+    {
+        "id":2,
+        "question":"Qual o Planeta é conhecido como vermelho??",
+        "options":["Venuus", "Marte","Jupiter","Saturno"],
+        "answer": "Marte"
+    },
+    {
+        "id":3,
+        "question":"Qual é a seleçao mais forte?",
+        "options":["Brasil", "França","Argetina","peru"],
+        "answer": "Argentina"
+    },
+    {
+        "id":4,
+        "question":"Qual é o melhor anime?",
+        "options":["naruto", "boruto","pokemon","dragon ball"],
+        "answer": "naruto"
+    },
+    {
+        "id":5,
+        "question":"Qual é o melhor stilo?",
+        "options":["raio", "terra","agua","vento"],
+        "answer": "raio"
+    }
+]
